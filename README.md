@@ -4,37 +4,23 @@ An interactive research demonstration by **Ya-Wen Cheng**, Accounting & Informat
 
 **[Open the website](https://yawencheng-0606.github.io/honeycomb/)** · **[Presentation guide](PRESENTATION.md)** · [Source repository](https://github.com/YaWenCheng-0606/future-financial-reports-demonstration)
 
-Honeycomb starts with a user's question and connects company information to asset-level evidence, comparable companies, earlier periods and external observations. The woodland design reflects the creator's preference for Winnie the Pooh imagery. The demonstration uses the fictional **Miklos & Co.** and synthetic records throughout.
+## The vision
 
-## Continuous auditing: follow a financial number
+Honeycomb imagines a shared financial information ecosystem that connects financial statements, transaction records, company relationships and external observations. People begin with a question and follow the answer to its sources, assumptions and relevant evidence. The long-term vision is for companies and other organizations to participate across a common platform, with access tailored to each user's organization, purpose and authorization.
 
-Choose **External auditor**, then select **Continuous audit case** in the research desk. You can also [open the standalone case](https://yawencheng-0606.github.io/honeycomb/audit.html).
+The same information can support different questions: an investor may explore a property's value, an auditor may trace a transaction, a tax analyst may examine a book–tax difference, and management may compare results with public peer information. Source identity, authorization, data integrity and independent assurance are distinct questions.
 
-Honeycomb's long-term vision is a shared financial information ecosystem connecting companies, authorized users and evidence across organizational boundaries. An auditor can trace:
+**This is a research prototype.** All companies, transactions, financial figures, credentials and case records are fictional or synthetic. The platform does not currently hold global companies' financial information or connect to live financial databases. The woodland design reflects the creator's preference for Winnie the Pooh imagery.
 
-**Financial statement item → underlying transaction → counterparty records → corporate relationships → subsequent payments and estimates → auditor judgment**
+## What Honeycomb brings together
 
-### Fictional case: computer purchase on credit
+- **Question-first exploration:** start with a financial question and see an illustrative answer, supporting records and calculations.
+- **Financial and external information:** connect company figures to earlier periods, peers and simulated property observations.
+- **Different user perspectives:** demonstrate what an investor, tax analyst, auditor, manager or regulator might be allowed to view.
+- **Evidence and source context:** show source, simulated authority, calculation assumptions, review scope and a local evidence history.
+- **Continuous auditing vision:** explore how transaction, counterparty, relationship and subsequent-event evidence might inform ongoing audit work.
 
-All organizations, records, events and figures below are synthetic. Buyer A reports **$500,000 gross computer equipment** at December 31, 2025, including a **$100,000** computer purchase from Seller B on 60-day credit. Excluding tax and freight:
-
-| Buyer A | Seller B |
-| --- | --- |
-| Dr computer equipment $100,000; Cr accounts payable $100,000 | Dr accounts receivable $100,000; Cr sales revenue $100,000 |
-
-Seller B's associated inventory and cost-of-sales entries are omitted from this illustration. The figures agree, but Buyer A's simulated receiving record is dated January 3, 2026, while Seller B records delivery on December 31, 2025. The auditor inspects contractual terms and delivery evidence before reaching a cutoff conclusion. Matching is not independent confirmation, proof of delivery, or proof against collusion.
-
-A fictional registry shows Buyer A was established six months earlier and shares a director with Seller B; ownership and control remain unconfirmed. These are **review indicators**, not proof of fraud or a shell company.
-
-A later simulated **$60,000 payment on February 15, 2026** leaves $40,000 outstanding. The auditor evaluates its relevance to the year-end receivable and loss estimate, separating information available at the reporting date from later events. Payment speed alone does not determine credit losses.
-
-For Buyer A's $100,000 computers, assuming zero residual value, straight-line depreciation and a full year of use, **8 years produces $12,500 per year**, while **5 years produces $20,000**: a **$7,500 annual difference**. A fictional seller warranty dataset shows 30 of 100 comparable units had a repair within three years. This dataset covers warranty claims, not all failures or full economic lives. Repair is not retirement, and the difference is not a measured discretionary accrual or evidence of earnings manipulation. The auditor evaluates actual usage, maintenance, obsolescence and replacement policy.
-
-### Continuous review
-
-The demonstration lets a user move through the evidence, reveal a later payment, and enter an in-memory note. The intended future workflow is to detect relevant updates, identify affected claims, assign review and document the outcome. Real data integration, entity matching, authenticated access, independent evidence, confirmation procedures and durable audit workpapers remain proposed. A completed system check would not itself constitute an audit opinion or independent assurance.
-
-The proposed study compares audit review with and without connected counterparty and relationship information, using equivalent underlying evidence. Outcomes include appropriate identification of cases requiring investigation, false alerts, review time and support for conclusions. Risks include incomplete participation, non-independent sources, poor entity matching, hindsight and overreliance on system flags.
+Actual data connectors, continuous monitoring, authenticated access and formal assurance are proposed capabilities, not services currently provided by this prototype.
 
 ## Research purpose
 
@@ -42,21 +28,22 @@ The proposed platform could lower the cost of finding, matching and verifying fi
 
 A suitable study would give participants the same underlying evidence and compare conventional cross-source research with an integrated workflow. Measures could include completion time, entity or period mismatches, unsupported conclusions, reproducibility and understanding of source assurance.
 
-## Explore the prototype
 
-Start with **Guided demo** for a seven-chapter presentation, or choose a perspective:
+## Explore by user
 
-| Perspective | Additional information in this demonstration |
-| --- | --- |
-| Investor | Public financial information and external property observations |
-| IRS analyst | Public information plus a synthetic return reconciliation for assigned case MKG-25-TAX |
-| External auditor | Public information, an internal asset register and an assurance-scope illustration |
-| Company management | Public information, an internal asset register, planning assumptions and a version correction |
-| Financial regulator | Public information and an assurance-scope illustration |
+Start with **Guided demo** for the seven-chapter presentation, or select a perspective on the homepage.
 
-Role selection is **not a login**. These browser controls demonstrate a proposed policy interaction and do not secure confidential data. All shipped records are synthetic and inspectable in the source. Production access must be authenticated and enforced on a server for the specific user, organization, purpose, case or engagement.
+| User | Question or task illustrated | Information in the current demonstration |
+| --- | --- | --- |
+| **Investor** | Could a property have value not reflected in its carrying amount? | Public financial information and synthetic external property observations |
+| **IRS analyst** | Why do book income and current tax differ? | Public information and a synthetic return reconciliation for assigned demo case MKG-25-TAX |
+| **External auditor** | What evidence supports a number, and what needs further review? | Synthetic asset register, assurance-scope illustration and cross-company audit case |
+| **Company management** | How might internal information support a decision or correction? | Synthetic internal asset register, planning assumptions and a version correction |
+| **Financial regulator** | How can disclosure consistency, sources and assurance scope be explored? | Public demonstration information and an assurance-scope illustration |
 
-### Asset question
+Role selection **simulates access and is not a login**. All shipped information is synthetic and inspectable in the browser. Production access would need authenticated, server-enforced permissions specific to the user, organization, purpose and engagement.
+
+### 1. Investor — Explore a potential asset value gap
 
 Ask: **“Does Miklos & Co. have undervalued assets?”**
 
@@ -69,7 +56,7 @@ Cash proceeds before tax and debt repayment = 140 − 5 = $135 million
 
 The sale-price and selling-cost sliders recalculate the scenario. Under the simplified ordinary US GAAP asset-sale assumption, a recognized disposal gain would normally enter **earnings, not OCI**. A market estimate is not an already recognized gain. A gap between market value and carrying amount does not establish a financial-statement error or undervaluation of the company's shares. The model holds carrying amount constant after the reporting date and excludes intervening depreciation, taxes, financing and unusual transaction terms.
 
-### Tax question
+### 2. IRS analyst — Examine a book–tax difference
 
 Ask: **“Why does Miklos & Co. earn more but pay less tax?”**
 
@@ -85,6 +72,44 @@ Total book tax expense                       20m
 ```
 
 **20% is a toy-model assumption, not the US statutory corporate tax rate.** Cash paid equals current expense only by assumption in this example. The timing difference explains the lower current tax in the toy model; a lower cash payment than peers does not establish underreporting.
+
+### 3. External auditor — Follow a financial number
+
+Choose **External auditor**, then select **Continuous audit case** in the research desk. You can also [open the standalone case](https://yawencheng-0606.github.io/honeycomb/audit.html).
+
+Honeycomb's long-term vision is a shared financial information ecosystem connecting companies, authorized users and evidence across organizational boundaries. An auditor can trace:
+
+**Financial statement item → underlying transaction → counterparty records → corporate relationships → subsequent payments and estimates → auditor judgment**
+
+#### Fictional case: computer purchase on credit
+
+All organizations, records, events and figures below are synthetic. Buyer A reports **$500,000 gross computer equipment** at December 31, 2025, including a **$100,000** computer purchase from Seller B on 60-day credit. Excluding tax and freight:
+
+| Buyer A | Seller B |
+| --- | --- |
+| Dr computer equipment $100,000; Cr accounts payable $100,000 | Dr accounts receivable $100,000; Cr sales revenue $100,000 |
+
+Seller B's associated inventory and cost-of-sales entries are omitted from this illustration. The figures agree, but Buyer A's simulated receiving record is dated January 3, 2026, while Seller B records delivery on December 31, 2025. The auditor inspects contractual terms and delivery evidence before reaching a cutoff conclusion. Matching is not independent confirmation, proof of delivery, or proof against collusion.
+
+A fictional registry shows Buyer A was established six months earlier and shares a director with Seller B; ownership and control remain unconfirmed. These are **review indicators**, not proof of fraud or a shell company.
+
+A later simulated **$60,000 payment on February 15, 2026** leaves $40,000 outstanding. The auditor evaluates its relevance to the year-end receivable and loss estimate, separating information available at the reporting date from later events. Payment speed alone does not determine credit losses.
+
+For Buyer A's $100,000 computers, assuming zero residual value, straight-line depreciation and a full year of use, **8 years produces $12,500 per year**, while **5 years produces $20,000**: a **$7,500 annual difference**. A fictional seller warranty dataset shows 30 of 100 comparable units had a repair within three years. This dataset covers warranty claims, not all failures or full economic lives. Repair is not retirement, and the difference is not a measured discretionary accrual or evidence of earnings manipulation. The auditor evaluates actual usage, maintenance, obsolescence and replacement policy.
+
+#### Continuous review
+
+The demonstration lets a user move through the evidence, reveal a later payment, and enter an in-memory note. The intended future workflow is to detect relevant updates, identify affected claims, assign review and document the outcome. Real data integration, entity matching, authenticated access, independent evidence, confirmation procedures and durable audit workpapers remain proposed. A completed system check would not itself constitute an audit opinion or independent assurance.
+
+The proposed study compares audit review with and without connected counterparty and relationship information, using equivalent underlying evidence. Outcomes include appropriate identification of cases requiring investigation, false alerts, review time and support for conclusions. Risks include incomplete participation, non-independent sources, poor entity matching, hindsight and overreliance on system flags.
+
+### 4. Company management — Review decisions and corrections
+
+Choose **Company management** to explore the synthetic internal asset register and planning assumptions alongside public information. The version-correction illustration shows how a changed company record can be presented with its history. A future authorized implementation could help management assess decisions and compare public peer results; the current example uses simulated data.
+
+### 5. Financial regulator — Inspect disclosure and assurance scope
+
+Choose **Financial regulator** to explore public demonstration information and an illustration of assurance scope. A future deployment would require appropriate legal authority, authenticated access and defined engagement or case boundaries; selecting this role in the demo does not grant access to any real regulatory system.
 
 ## Sources, agent authority and evidence
 
@@ -132,6 +157,7 @@ Open `http://localhost:8000/`. Use localhost or HTTPS so the browser can expose 
 - `data.js` — synthetic data, permissions and real reference links.
 - `app.js` — scenario routing, calculations, role views and guided tour.
 - `trust.js` — local hash-chain implementation and explicitly simulated credential checks.
+- `audit.html` — interactive, synthetic continuous-auditing case.
 - `assets/` — artwork and icon assets.
 - `PRESENTATION.md` — a six-to-eight-minute professor demonstration.
 
