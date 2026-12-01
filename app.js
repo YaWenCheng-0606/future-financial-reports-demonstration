@@ -61,7 +61,7 @@
   }
   async function selectRole(id,options){
     if(!D.roles.some((r)=>r.id===id))return;
-    S.role=id;S.last=null;S.question='';S.price=140;S.cost=5;closeDialog();$('#welcome').hidden=true;$('#workspace').hidden=false;
+    S.role=id;$('#audit-case-nav').hidden=id!=='auditor';$('#audit-case-nav').style.display=id==='auditor'?'':'none';S.last=null;S.question='';S.price=140;S.cost=5;closeDialog();$('#welcome').hidden=true;$('#workspace').hidden=false;
     $('#current-role').textContent=role().shortTitle;$('#role-icon').innerHTML=icon(id);
     $('#role-description').textContent=role().focus;$('#current-scope').textContent=role().scope;
     $('#question').value='';$('#question').placeholder=role().suggestions[0];
@@ -79,6 +79,7 @@
     document.querySelectorAll('.desk-view').forEach((el)=>{el.hidden=el.id!=='view-'+view;});
     document.querySelectorAll('[data-view]').forEach((el)=>el.classList.toggle('active',el.classList.contains('desk-link')&&el.dataset.view===view));
     $('#view-name').textContent=viewNames[view]||view;
+    if(view==='audit-case')$('#view-name').textContent='Continuous audit case';
     if(view==='sources')renderSources();
     if(view==='permissions')renderPermissions();
     if(view==='ledger')renderLedger();
