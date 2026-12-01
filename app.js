@@ -57,7 +57,7 @@
     return '<div class="answer-footer"><span>Company facts · external observations · platform estimates are separately attributed.</span><button class="text-link" data-action="export">Download evidence pack ↓</button></div>';
   }
   function renderRoles(){
-    $('#role-grid').innerHTML=D.roles.map((r)=>'<button class="role-card" data-role="'+r.id+'"><span class="role-icon">'+icon(r.id)+'</span><span class="role-arrow" aria-hidden="true"><svg class="inline-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M4 4h10v10"/></svg></span><b>'+esc(r.title)+'</b><p>'+esc(r.subtitle)+'</p><span class="role-scope">'+(r.id==='investor'?'PUBLIC EVIDENCE':'SCOPED DEMO ACCESS')+'</span></button>').join('');
+    $('#role-grid').innerHTML=D.roles.map((r)=>'<button class="role-card" data-role="'+r.id+'"><span class="role-icon">'+icon(r.id)+'</span><span class="role-arrow" aria-hidden="true"><svg class="inline-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M4 4h10v10"/></svg></span><b>'+esc(r.title)+'</b><p>'+esc(r.subtitle)+'</p><span class="role-scope">'+(r.id==='investor'?'PUBLIC EVIDENCE':'SCOPED DEMO ACCESS')+'</span></button>').join('') + '<button class="role-card" data-role="internal-auditor"><span class="role-icon">✿</span><span class="role-arrow" aria-hidden="true">↗</span><b>Internal auditor</b><p>Trace transactions, estimates and audit cases.</p><span class="role-scope">SCOPED DEMO ACCESS</span></button>';
   }
   async function selectRole(id,options){
     if(!D.roles.some((r)=>r.id===id))return;
@@ -283,6 +283,7 @@
   function endTour(){S.tour=-1;$('#tour-bar').hidden=true;document.body.classList.remove('tour-active');}
   document.addEventListener('click',async(e)=>{
     const target=e.target.closest('button,a');if(!target)return;
+    if(target.dataset.role==='internal-auditor'){window.location.href='internal-audit.html';return;}
     if(target.dataset.role){await selectRole(target.dataset.role);return;}
     if(target.dataset.question){await ask(target.dataset.question);return;}
     if(target.dataset.source){openSource(target.dataset.source);return;}
