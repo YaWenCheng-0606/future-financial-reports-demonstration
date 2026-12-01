@@ -35,7 +35,6 @@
           <div class="art-caption">A thoughtful little place for big questions.</div>
         </div>
       </div>
-      <section class="idea-strip" aria-label="Continuous audit case"><div class="strip-number">✦</div><div><span class="eyebrow">NEW INTERACTIVE CASE</span><h2>Follow a financial number<br>to the audit evidence.</h2></div><div class="strip-copy"><p>Explore a fictional cross-company transaction, payments, estimates and auditor judgment.</p><a class="button primary" href="audit.html">Explore the continuous audit case</a></div></section>
       <section id="role-picker" class="role-section" aria-labelledby="role-heading">
         <div class="section-heading"><div><span class="eyebrow">01 / CHOOSE YOUR PERSPECTIVE</span><h2 id="role-heading">Same company. Different questions.</h2></div><p>Your role shapes the evidence you can explore.<br><span class="subtle">Role selection simulates access; it is not a real login.</span></p></div>
         <div id="role-grid" class="role-grid"></div>
@@ -47,6 +46,7 @@
       <aside class="workspace-nav" aria-label="Research workspace">
         <div class="workspace-label">YOUR RESEARCH DESK</div>
         <button class="desk-link active" data-view="ask"><span aria-hidden="true">✦</span> Ask &amp; explore</button>
+        <button class="desk-link" data-view="audit-case" id="audit-case-nav" hidden><span aria-hidden="true">✿</span> Continuous audit case</button>
         <button class="desk-link" data-view="sources"><span aria-hidden="true">⌘</span> Source network</button>
         <button class="desk-link" data-view="permissions"><span aria-hidden="true">◇</span> Roles &amp; access</button>
         <button class="desk-link" data-view="ledger"><span aria-hidden="true">▤</span> Evidence trail</button>
@@ -62,6 +62,7 @@
           <form id="question-form" class="question-box"><label for="question">What would you like to understand?</label><div class="question-row"><span class="question-spark" aria-hidden="true">✦</span><input id="question" autocomplete="off" placeholder="Does Miklos & Co. have undervalued assets?"><button class="button primary" id="ask-button" type="submit">Ask the agent <span aria-hidden="true"><svg class="inline-arrow" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M4 4h10v10"/></svg></span></button></div><div id="suggestions" class="suggestion-row"></div><div class="input-note">Interactive scenario agent · English or Chinese example questions · no live model or database connection</div></form>
           <div id="answer-area" aria-live="polite"></div>
         </section>
+        <section id="view-audit-case" class="desk-view" hidden><iframe title="Continuous audit case" src="audit.html?embedded=1" style="width:100%;height:1600px;border:0;border-radius:18px;background:#f8f7ef"></iframe></section>
         <section id="view-sources" class="desk-view" hidden></section>
         <section id="view-permissions" class="desk-view" hidden></section>
         <section id="view-ledger" class="desk-view" hidden></section>
