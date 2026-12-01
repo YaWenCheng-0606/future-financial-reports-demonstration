@@ -37,6 +37,7 @@ Start with **Guided demo** for the seven-chapter presentation, or select a persp
 | --- | --- | --- |
 | **Investor** | Could a property have value not reflected in its carrying amount? | Public financial information and synthetic external property observations |
 | **IRS analyst** | Why do book income and current tax differ? | Public information and a synthetic return reconciliation for assigned demo case MKG-25-TAX |
+| **Internal auditor** | How do transactions, counterparties and estimates support continuous review? | Synthetic five-tab workspace for B Company, with authorized buyer records, cases and a simulated subsequent payment |
 | **External auditor** | What evidence supports a number, and what needs further review? | Synthetic asset register, assurance-scope illustration and cross-company audit case |
 | **Company management** | How might internal information support a decision or correction? | Synthetic internal asset register, planning assumptions and a version correction |
 | **Financial regulator** | How can disclosure consistency, sources and assurance scope be explored? | Public demonstration information and an assurance-scope illustration |
@@ -103,6 +104,10 @@ The demonstration lets a user move through the evidence, reveal a later payment,
 
 The proposed study compares audit review with and without connected counterparty and relationship information, using equivalent underlying evidence. Outcomes include appropriate identification of cases requiring investigation, false alerts, review time and support for conclusions. Risks include incomplete participation, non-independent sources, poor entity matching, hindsight and overreliance on system flags.
 
+### Internal auditor — Trace a transaction through continuous review
+
+Choose **Internal auditor** on the homepage to open the five-tab Internal Audit Workspace. The fictional seller B's $1,000,000 gross accounts receivable includes a $100,000 invoice to buyer A. Drill from the balance sheet to the invoice; compare simulated authorized buyer and seller records; inspect the shared-director relationship; review payment and useful-life assumptions; and document a case. The $2,000 item-level loss estimate is part of the fictional $40,000 total allowance. All figures are synthetic. Updates and notes are browser-session simulations, not live monitoring or durable workpapers. Third-party access is simulated and is not security enforcement.
+
 ### 4. Company management — Review decisions and corrections
 
 Choose **Company management** to explore the synthetic internal asset register and planning assumptions alongside public information. The version-correction illustration shows how a changed company record can be presented with its history. A future authorized implementation could help management assess decisions and compare public peer results; the current example uses simulated data.
@@ -158,6 +163,7 @@ Open `http://localhost:8000/`. Use localhost or HTTPS so the browser can expose 
 - `app.js` — scenario routing, calculations, role views and guided tour.
 - `trust.js` — local hash-chain implementation and explicitly simulated credential checks.
 - `audit.html` — interactive, synthetic continuous-auditing case.
+- `internal-audit.html` — five-tab Internal Auditor workspace and synthetic transaction case.
 - `assets/` — artwork and icon assets.
 - `PRESENTATION.md` — a six-to-eight-minute professor demonstration.
 
