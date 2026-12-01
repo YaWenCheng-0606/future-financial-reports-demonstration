@@ -8,7 +8,7 @@ Honeycomb starts with a user's question and connects company information to asse
 
 ## Continuous auditing: follow a financial number
 
-**[Open the interactive continuous audit case](https://yawencheng-0606.github.io/honeycomb/audit.html)**
+Choose **External auditor**, then select **Continuous audit case** in the research desk. You can also [open the standalone case](https://yawencheng-0606.github.io/honeycomb/audit.html).
 
 Honeycomb's long-term vision is a shared financial information ecosystem connecting companies, authorized users and evidence across organizational boundaries. An auditor can trace:
 
