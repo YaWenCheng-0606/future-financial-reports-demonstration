@@ -6,6 +6,36 @@ An interactive research demonstration by **Ya-Wen Cheng**, Accounting & Informat
 
 Honeycomb starts with a user's question and connects company information to asset-level evidence, comparable companies, earlier periods and external observations. The woodland design reflects the creator's preference for Winnie the Pooh imagery. The demonstration uses the fictional **Miklos & Co.** and synthetic records throughout.
 
+## Continuous auditing: follow a financial number
+
+**[Open the interactive continuous audit case](https://yawencheng-0606.github.io/honeycomb/audit.html)**
+
+Honeycomb's long-term vision is a shared financial information ecosystem connecting companies, authorized users and evidence across organizational boundaries. An auditor can trace:
+
+**Financial statement item → underlying transaction → counterparty records → corporate relationships → subsequent payments and estimates → auditor judgment**
+
+### Fictional case: computer purchase on credit
+
+All organizations, records, events and figures below are synthetic. Buyer A reports **$500,000 gross computer equipment** at December 31, 2025, including a **$100,000** computer purchase from Seller B on 60-day credit. Excluding tax and freight:
+
+| Buyer A | Seller B |
+| --- | --- |
+| Dr computer equipment $100,000; Cr accounts payable $100,000 | Dr accounts receivable $100,000; Cr sales revenue $100,000 |
+
+Seller B's associated inventory and cost-of-sales entries are omitted from this illustration. The figures agree, but Buyer A's simulated receiving record is dated January 3, 2026, while Seller B records delivery on December 31, 2025. The auditor inspects contractual terms and delivery evidence before reaching a cutoff conclusion. Matching is not independent confirmation, proof of delivery, or proof against collusion.
+
+A fictional registry shows Buyer A was established six months earlier and shares a director with Seller B; ownership and control remain unconfirmed. These are **review indicators**, not proof of fraud or a shell company.
+
+A later simulated **$60,000 payment on February 15, 2026** leaves $40,000 outstanding. The auditor evaluates its relevance to the year-end receivable and loss estimate, separating information available at the reporting date from later events. Payment speed alone does not determine credit losses.
+
+For Buyer A's $100,000 computers, assuming zero residual value, straight-line depreciation and a full year of use, **8 years produces $12,500 per year**, while **5 years produces $20,000**: a **$7,500 annual difference**. A fictional seller warranty dataset shows 30 of 100 comparable units had a repair within three years. This dataset covers warranty claims, not all failures or full economic lives. Repair is not retirement, and the difference is not a measured discretionary accrual or evidence of earnings manipulation. The auditor evaluates actual usage, maintenance, obsolescence and replacement policy.
+
+### Continuous review
+
+The demonstration lets a user move through the evidence, reveal a later payment, and enter an in-memory note. The intended future workflow is to detect relevant updates, identify affected claims, assign review and document the outcome. Real data integration, entity matching, authenticated access, independent evidence, confirmation procedures and durable audit workpapers remain proposed. A completed system check would not itself constitute an audit opinion or independent assurance.
+
+The proposed study compares audit review with and without connected counterparty and relationship information, using equivalent underlying evidence. Outcomes include appropriate identification of cases requiring investigation, false alerts, review time and support for conclusions. Risks include incomplete participation, non-independent sources, poor entity matching, hindsight and overreliance on system flags.
+
 ## Research purpose
 
 The proposed platform could lower the cost of finding, matching and verifying financial information. Its research questions concern investment, audit and management efficiency, source accountability, and conditions associated with adverse selection. These are **hypotheses to evaluate**, not demonstrated causal effects or quantified benefits.
